@@ -1,3 +1,5 @@
+#WebMidi.js Wiki
+
 This page may grow to include more information but, for now, its sole purpose is to gather suggestions for enhancements which I hate to see linger in the "Issues" section.
 
 ## Enhancements
