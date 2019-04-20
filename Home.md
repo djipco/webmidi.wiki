@@ -18,6 +18,6 @@ This page may grow to include more information but, for now, its sole purpose is
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
 * Allow `send()` and `sendsysex()` to accept `Uint8Array`
 * Calculate time values and make them directly available for `songposition` and `timecode` message
-* Improve unit tests coverage
+* Improve unit tests coverage and setup proper test environment ([Issue #59](https://github.com/djipco/webmidi/issues/59))
 * Evaluate dropping *grunt* in favor of *parcel*, *rollup* or *webpack* ([Issue #61](https://github.com/djipco/webmidi/issues/61))
 * Evaluate dropping support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
