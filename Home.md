@@ -21,4 +21,4 @@ This page may grow to include more information but, for now, its sole purpose is
 * Improve unit tests coverage and setup proper test environment ([Issue #59](https://github.com/djipco/webmidi/issues/59))
 * Evaluate dropping *grunt* in favor of *parcel*, *rollup* or *webpack* ([Issue #61](https://github.com/djipco/webmidi/issues/61))
 * Evaluate dropping support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
-* Evaluate the necessity of calling WebMidi.enable(), should it do that automatically
+* Evaluate the necessity of calling `WebMidi.enable()`, should it do that automatically
