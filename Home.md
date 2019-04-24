@@ -22,4 +22,7 @@ This page may grow to include more information but, for now, its sole purpose is
 * Evaluate dropping *grunt* in favor of *parcel*, *rollup* or *webpack* ([Issue #61](https://github.com/djipco/webmidi/issues/61))
 * Evaluate dropping support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
 * Evaluate the necessity of calling `WebMidi.enable()`, should it do that automatically
-* Implement a better testing architecture ([Issue #66](https://github.com/djipco/webmidi/issues/66))
+* Implement a better testing architecture ([Issue #66](https://github.com/djipco/webmidi/issues/66) and [#70](https://github.com/djipco/webmidi/issues/70))
+
+
+https://github.com/djipco/webmidi/issues/70
