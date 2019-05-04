@@ -34,3 +34,61 @@ This page may grow to include more information but, for now, its sole purpose is
 
 * Implement `clear()` method when supported upstream ([Issue #52](https://github.com/djipco/webmidi/issues/52))
 * Look into the new parameter ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) for requestMIDIAccess
+
+## Proposal for ES6 code-style and file-structure
+
+```  
+// I like to be explicit in ES6,
+// I like named imports
+import { a } from "a";
+
+// Why not see what goes in and what 
+// goes out at the top?
+export c
+
+// Yes, why not use good old named functions
+// to make use of hoisting?
+export function b() {
+  // do stuff
+  // ...
+}
+
+// Via named exports every function in a 
+// file could be tested separately
+export function c(){
+  d()
+}
+
+// async example
+async function d() {
+  try {
+    const result = await giveMeSomePromiseBack()
+    //.. do something with the result
+    return result
+  } catch(error) {
+    throw new Error(error)
+  }
+}
+
+// Save code lines due to destructuring
+function x(props) {
+  const {
+    a: {
+      b: {
+        c = 0
+      }
+    }
+  } = props
+  // do something with c!
+}
+
+// Merge objects or arrays by spreading
+function something(state){
+  const myObject = {
+    ...state, 
+    importantField: 'importantField'
+  }
+
+  const [firstValue, ...rest] = something
+}
+```  
