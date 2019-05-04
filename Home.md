@@ -37,7 +37,7 @@ This page may grow to include more information but, for now, its sole purpose is
 
 ## Proposal for ES6 code-style and file-structure
 
-```  
+```javascript
 // I like to be explicit in ES6,
 // I like named imports
 import { a } from "a";
