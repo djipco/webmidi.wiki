@@ -11,6 +11,7 @@ This page may grow to include more information but, for now, its sole purpose is
 
 * Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))
 * Use ES6+ modern syntax and add default export so library can be imported with `import` ([Issue #49](https://github.com/djipco/webmidi/issues/49))
+* Use ES6 async and await with catching errors by try and catch
 * Allow listening for specific controller change messages
 * Add support for `once()`
 * Implement port `statechange` events (`connected` and `disconnected`)
