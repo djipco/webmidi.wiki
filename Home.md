@@ -34,6 +34,7 @@ This page may grow to include more information but, for now, its sole purpose is
 
 * Implement `clear()` method when supported upstream ([Issue #52](https://github.com/djipco/webmidi/issues/52))
 * Look into the new parameter ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) for requestMIDIAccess
+* Make sure the library responds well with the new requirement to always prompt users and be on hosted on secure origins: [https://www.chromestatus.com/feature/5138066234671104](https://www.chromestatus.com/feature/5138066234671104)
 
 ## Proposal for ES6 code-style and file-structure
 
