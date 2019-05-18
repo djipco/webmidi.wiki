@@ -14,11 +14,11 @@ This page may grow to include more information but, for now, its sole purpose is
 * Use ES6+ modern syntax and add default export so library can be imported with `import` ([Issue #49](https://github.com/djipco/webmidi/issues/49))
 * Use ES6 async and await with catching errors by try and catch
 * Allow listening for specific controller change messages
-* Add support for `once()`
+* Add support for `once()` (will create a listener once, automatically remove listener after event was handled)
 * Implement port `statechange` events (`connected` and `disconnected`)
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Allow specifying different note durations in `playNote()` ([Issue #75](https://github.com/djipco/webmidi/issues/75)). Consider the creation of a `Note` object?
-
+* Consider usage of pipelining operator for batching webmidi function calls: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
 
 ## Enhancements to evaluate
 
