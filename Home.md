@@ -18,6 +18,7 @@ This page may grow to include more information but, for now, its sole purpose is
 * Implement port `statechange` events (`connected` and `disconnected`)
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Allow specifying different note durations in `playNote()` ([Issue #75](https://github.com/djipco/webmidi/issues/75)). Consider the creation of a `Note` object?
+* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82))
 
 ## Enhancements to evaluate
 
