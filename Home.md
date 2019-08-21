@@ -7,20 +7,19 @@ This page may grow to include more information but, for now, its sole purpose is
 * ~~Improve unit tests coverage and setup proper test environment ([Issue #59](https://github.com/djipco/webmidi/issues/59), [#66](https://github.com/djipco/webmidi/issues/66) and [#70](https://github.com/djipco/webmidi/issues/70))~~
 * ~~Add support for `nrpn` events on `Input` object.~~
 
+As of August 2019, version 2 is pretty much feature frozen (hotfixes will be published if needed). Work should start soon on version 3 which will be a major overhaul.
 
 ## Enhancements planned for v3
 
-* Create some usage examples (`examples` folder)
-* Add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))
 * Use ES6+ modern syntax and add default export so library can be imported with `import` ([Issue #49](https://github.com/djipco/webmidi/issues/49))
-* Use ES6 async and await with catching errors by try and catch
-* Allow listening for specific controller change messages
-* Add support for `once()` (will create a listener once, automatically remove listener after event was handled)
+* Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages)
+* Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).
 * Implement port `statechange` events (`connected` and `disconnected`)
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Allow specifying different note durations in `playNote()` ([Issue #75](https://github.com/djipco/webmidi/issues/75)). Consider the creation of a `Note` object?
-* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82))
+* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
+* Create some usage examples (`examples` folder)
 
 ## Enhancements to evaluate
 
@@ -31,7 +30,7 @@ This page may grow to include more information but, for now, its sole purpose is
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 * Drop *grunt* in favor of *parcel*, *rollup* or *webpack* ([Issue #61](https://github.com/djipco/webmidi/issues/61))
 * Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
-* Drop the necessity of calling `WebMidi.enable()` (perhaps it should do that automatically)
+* Drop the necessity of calling `WebMidi.enable()` (can it, should it do that automatically)
 * Add methods for channel mode messages
 * Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
@@ -39,7 +38,7 @@ This page may grow to include more information but, for now, its sole purpose is
 ## Enhancements on standby (waiting for upstream)
 
 * Implement `clear()` method when supported upstream ([Issue #52](https://github.com/djipco/webmidi/issues/52))
-* Look into the new parameter ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) for requestMIDIAccess
+* Look into the new parameter ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) for `requestMIDIAccess`
 * Make sure the library responds well with the new requirement to always prompt users and be on hosted on secure origins: [https://www.chromestatus.com/feature/5138066234671104](https://www.chromestatus.com/feature/5138066234671104)
 
 ## Proposal for ES6 code-style and file-structure
