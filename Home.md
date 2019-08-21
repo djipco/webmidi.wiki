@@ -9,10 +9,12 @@ This page may grow to include more information but, for now, its sole purpose is
 
 As of August 2019, version 2 is pretty much feature frozen (hotfixes will be published if needed). Version 2.5.x will most likely be the last 2.x version. Work should start soon on version 3 which will be a major overhaul.
 
-## Enhancements planned for v3
+## Enhancements for upcoming v3
 
 * Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))
 * Use ES6+ modern syntax and add default export so library can be imported with `import` ([Issue #49](https://github.com/djipco/webmidi/issues/49))
+* Move to Parcel for packaging the library ([Issue #61](https://github.com/djipco/webmidi/issues/61))
+* Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages)
 * Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).
 * Implement port `statechange` events (`connected` and `disconnected`)
@@ -28,8 +30,6 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be pub
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
 * Allow `send()` and `sendsysex()` to accept `Uint8Array`
 * Calculate time values and make them directly available for `songposition` and `timecode` message
-* Drop *grunt* in favor of *parcel*, *rollup* or *webpack* ([Issue #61](https://github.com/djipco/webmidi/issues/61))
-* Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
 * Drop the necessity of calling `WebMidi.enable()` (can it, should it do that automatically)
 * Add methods for channel mode messages
 * Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
