@@ -7,7 +7,7 @@ This page may grow to include more information but, for now, its sole purpose is
 * ~~Improve unit tests coverage and setup proper test environment ([Issue #59](https://github.com/djipco/webmidi/issues/59), [#66](https://github.com/djipco/webmidi/issues/66) and [#70](https://github.com/djipco/webmidi/issues/70))~~
 * ~~Add support for `nrpn` events on `Input` object.~~
 
-As of August 2019, version 2 is pretty much feature frozen (hotfixes will be published if needed). Version 2.5.x will most likely be the last 2.x version. Work should start soon on version 3 which will be a major overhaul.
+As of August 2019, version 2 is pretty much feature frozen (hotfixes will be released if needed). Version 2.5.x will most likely be the last 2.x version. Work should start soon on version 3 which will be a major overhaul.
 
 ## Enhancements for upcoming v3
 
