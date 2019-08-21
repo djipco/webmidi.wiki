@@ -15,7 +15,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))
 * Move to Parcel for packaging the library ([Issue #61](https://github.com/djipco/webmidi/issues/61))
 * Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
-* Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages)
+* Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 * Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).
 * Implement port `statechange` events (`connected` and `disconnected`)
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
