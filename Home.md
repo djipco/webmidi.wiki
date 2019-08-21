@@ -6,7 +6,6 @@ This page may grow to include more information but, for now, its sole purpose is
 
 * ~~Improve unit tests coverage and setup proper test environment ([Issue #59](https://github.com/djipco/webmidi/issues/59), [#66](https://github.com/djipco/webmidi/issues/66) and [#70](https://github.com/djipco/webmidi/issues/70))~~
 * ~~Add support for `nrpn` events on `Input` object.~~
-* Restore ability to run test suite against specific browser implementations.
 
 
 ## Enhancements planned for v3
