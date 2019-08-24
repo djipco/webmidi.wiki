@@ -20,12 +20,12 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Implement port `statechange` events (`connected` and `disconnected`)
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Allow specifying different note durations in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
-* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Create some usage examples (`examples` folder)
 
 ## Enhancements to evaluate
 
 * Add official support for Node.js ([Issue #15](https://github.com/djipco/webmidi/issues/15))
+* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
 * Allow `send()` and `sendsysex()` to accept `Uint8Array`
