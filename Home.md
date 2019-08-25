@@ -19,7 +19,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).
 * Implement port `statechange` events (`connected` and `disconnected`)
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
-* Allow specifying different note durations in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
+* Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
 * Create some usage examples (`examples` folder)
 
 ## Enhancements to evaluate
