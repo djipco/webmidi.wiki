@@ -34,6 +34,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Add methods for channel mode messages
 * Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
+* Add an arpeggiator method
 
 ## Enhancements on standby (waiting for upstream)
 
