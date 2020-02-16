@@ -36,6 +36,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
 * Add an arpeggiator method
 * Add the ability to transpose inputs and outputs
+* Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
 
 ## Enhancements on standby (waiting for upstream)
 
