@@ -22,7 +22,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
 * Create some usage examples (`examples` folder)
 * Make `WebMidi` a singleton (see example [here](https://www.sitepoint.com/javascript-design-patterns-singleton/))
-
+* Consider moving to a GPLv3 license.
 
 
 ## Enhancements to evaluate
