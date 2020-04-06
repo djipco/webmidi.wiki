@@ -14,7 +14,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))
 * Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))
 * Move to Rollup for packaging the library ([Issue #61](https://github.com/djipco/webmidi/issues/61))
-* Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))
+* ~~Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))~~
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 * Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).
 * Implement port `statechange` events (`connected` and `disconnected`)
@@ -23,6 +23,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Create some usage examples (`examples` folder)
 * Make `WebMidi` a singleton (see example [here](https://www.sitepoint.com/javascript-design-patterns-singleton/))
 * Consider moving to a GPLv3 license.
+
 
 
 ## Enhancements to evaluate
@@ -40,6 +41,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 * Add an arpeggiator method
 * Add the ability to transpose inputs and outputs
 * Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
+* Add [editorconfig file](https://atom.io/packages/editorconfig)
 
 ## Enhancements on standby (waiting for upstream)
 
