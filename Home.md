@@ -23,7 +23,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
 * Create some usage examples (`examples` folder)
-* Make `WebMidi` a singleton (see example [here](https://www.sitepoint.com/javascript-design-patterns-singleton/))
+* ~~Make `WebMidi` a singleton (see example [here](https://www.sitepoint.com/javascript-design-patterns-singleton/))~~
 * Add a CONTRIBUTING.md file
 * Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))
 
