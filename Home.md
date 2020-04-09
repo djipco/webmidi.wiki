@@ -27,6 +27,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add a CONTRIBUTING.md file
 * Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))
 * Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
+* WebMidi should dispatch 'enabled' and 'disabled' event
+* Check that disable() really does disable everything
 
 
 ## Enhancements to evaluate
