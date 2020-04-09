@@ -26,6 +26,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~Make `WebMidi` a singleton (see example [here](https://www.sitepoint.com/javascript-design-patterns-singleton/))~~
 * Add a CONTRIBUTING.md file
 * Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))
+* Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
 
 
 ## Enhancements to evaluate
@@ -41,7 +42,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
 * Add an arpeggiator method
 * Add the ability to transpose inputs and outputs
-* Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
 * Add [editorconfig file](https://atom.io/packages/editorconfig)
 
 ## Enhancements on standby (waiting for upstream)
