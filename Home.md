@@ -29,6 +29,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
 * WebMidi should dispatch 'enabled' and 'disabled' event
 * Check that disable() really does disable everything
+* Add methods for channel mode messages
 
 
 ## Enhancements to evaluate
@@ -39,7 +40,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
 * Allow `send()` and `sendsysex()` to accept `Uint8Array`
 * Calculate time values and make them directly available for `songposition` and `timecode` message
-* Add methods for channel mode messages
 * Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
 * Add an arpeggiator method
