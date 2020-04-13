@@ -30,6 +30,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~WebMidi should dispatch 'enabled' and 'disabled' event~~
 * ~~Check that disable() really does disable everything~~
 * ~~Add methods for channel mode messages~~
+* ~~Implement `clear()` method ([Issue #52](https://github.com/djipco/webmidi/issues/52))~~ [this will only start to work when supported by upstream).
 
 
 ## Enhancements to evaluate
@@ -47,6 +48,5 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 
 ## Enhancements on standby (waiting for upstream)
 
-* Implement `clear()` method when supported upstream ([Issue #52](https://github.com/djipco/webmidi/issues/52))
 * Look into the new parameter ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) for `requestMIDIAccess`
 * Make sure the library responds well with the new requirement to always prompt users and be on hosted on secure origins: [https://www.chromestatus.com/feature/5138066234671104](https://www.chromestatus.com/feature/5138066234671104)
