@@ -14,12 +14,12 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 Work on v3 has started in the **develop** branch. It will be a major overhaul.
 
 * Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))
-* Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))
+* ~~Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))~~
 * ~~Move to Rollup for packaging the library ([Issue #61](https://github.com/djipco/webmidi/issues/61))~~
 * ~~Drop support for Bower ([Issue #60](https://github.com/djipco/webmidi/issues/60))~~
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
-* Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).
-* Implement port `statechange` events (`connected` and `disconnected`)
+* ~~Extend a proper event library to allow for modern event support (probably [djipevents](https://github.com/djipco/djipevents)).~~
+* ~~Implement port `statechange` events (`connected` and `disconnected`)~~
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
 * Create some usage examples (`examples` folder)
@@ -27,9 +27,9 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add a CONTRIBUTING.md file
 * Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))
 * Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.
-* WebMidi should dispatch 'enabled' and 'disabled' event
-* Check that disable() really does disable everything
-* Add methods for channel mode messages
+* ~~WebMidi should dispatch 'enabled' and 'disabled' event~~
+* ~~Check that disable() really does disable everything~~
+* ~~Add methods for channel mode messages~~
 
 
 ## Enhancements to evaluate
