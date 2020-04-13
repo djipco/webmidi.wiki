@@ -46,7 +46,3 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
 * Add the ability to transpose inputs and outputs
 * Add [editorconfig file](https://atom.io/packages/editorconfig)
-
-## Enhancements on standby (waiting for upstream)
-
-* Make sure the library responds well with the new requirement to always prompt users and be on hosted on secure origins: [https://www.chromestatus.com/feature/5138066234671104](https://www.chromestatus.com/feature/5138066234671104)
