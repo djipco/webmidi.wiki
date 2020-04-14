@@ -32,6 +32,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~Add methods for channel mode messages~~
 * ~~Implement `clear()` method ([Issue #52](https://github.com/djipco/webmidi/issues/52))~~ [this will automatically work when browsers add support for it).
 * ~~Added the new ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) parameter for `requestMIDIAccess`~~ [this will automatically work when browsers add support for it).
+* Emit events for all channel mode messages
 
 
 ## Enhancements to evaluate
