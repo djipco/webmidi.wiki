@@ -28,8 +28,9 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~Emit events for all channel mode messages~~
 * ~~Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))~~
 * ~~Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.~~
+* Create a `Note` object with `duration` and `velocity` property (perhaps with its own `play()` method, etc.)
+* Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). 
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
-* Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). Consider the creation of a `Note` object?
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
