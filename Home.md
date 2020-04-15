@@ -23,7 +23,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~WebMidi should dispatch 'enabled' and 'disabled' event~~
 * ~~Check that disable() really does disable everything~~
 * ~~Add methods for channel mode messages~~
-* ~~Implement `clear()` method ([Issue #52](https://github.com/djipco/webmidi/issues/52))~~ [this will automatically work when browsers add support for it).
+* ~~Implement `clear()` method ([Issue #52](https://github.com/djipco/webmidi/issues/52))~~ [this will automatically work when browsers add support for it but will show a warning in the console until then).
 * ~~Added the new ([software](https://webaudio.github.io/web-midi-api/#dom-midioptions)) parameter for `requestMIDIAccess`~~ [this will automatically work when browsers add support for it).
 * ~~Emit events for all channel mode messages~~
 * ~~Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))~~
