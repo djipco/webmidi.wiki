@@ -28,10 +28,14 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~Emit events for all channel mode messages~~
 * ~~Add `statusByte` and `dataBytes` properties to the event triggered when receiving messages ([#109](https://github.com/djipco/webmidi/issues/109))~~
 * ~~Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.~~
-* Create a `Note` object with `duration` and `velocity` property (perhaps with its own `play()` method, etc.)
+* ~~Create a `Note` object with `duration` and `velocity` property~~
 * Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). 
+* ~~Add official support for Node.js ([Issue #15](https://github.com/djipco/webmidi/issues/15))~~
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
+* Complete test suite for all objects
+* Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
+* Add a `relay()` (or `forward()`) method on the `Input` object.
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
 
@@ -39,7 +43,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 
 ## Enhancements to evaluate
 
-* Add official support for Node.js ([Issue #15](https://github.com/djipco/webmidi/issues/15))
+
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
