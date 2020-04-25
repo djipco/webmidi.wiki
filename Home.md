@@ -44,12 +44,14 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 
 ## Enhancements to evaluate
 
-
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
 * Allow `send()` and `sendsysex()` to accept `Uint8Array`
 * Calculate time values and make them directly available for `songposition` and `timecode` message
-* Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
 * Add [editorconfig file](https://atom.io/packages/editorconfig)
+
+## Enhancements that have been put on hold for now
+
+* Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
