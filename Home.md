@@ -30,7 +30,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~Deprecate the ability to send on all channels (default behaviour). This clogs up the MIDI stream and I do not really see a good use case for it.~~
 * ~~Create a `Note` object with `duration` and `velocity` property~~
 * ~~Add official support for Node.js ([Issue #15](https://github.com/djipco/webmidi/issues/15))~~
-* Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)). 
+* ~~Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)).~~ (this is now possible with `Note` objects. 
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
 * Complete test suite for all objects
