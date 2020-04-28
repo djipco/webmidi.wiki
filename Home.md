@@ -51,6 +51,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Allow `send()` and `sendsysex()` to accept `Uint8Array`
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
+* Add continuous integration tool
 
 ## Enhancements that have been put on hold for now
 
