@@ -40,6 +40,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add a `relay()` (or `forward()`) method on the `Input` object.
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
+* Add 2.x -> 3.x migration guide
 
 
 
