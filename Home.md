@@ -41,7 +41,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
 * Add 2.x -> 3.x migration guide
-
+* Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 
 
 ## Enhancements to evaluate
