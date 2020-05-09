@@ -38,7 +38,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Complete test suite for all objects
 * Add the ability to individually transpose inputs and outputs
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
-* Add a `relay()` (or `forward()`) method on the `Input` object.
+* Add a `relay()` (or `forward()`) method on the `Input` object (to behave like a physical MIDI THRU port)
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
 * Add 2.x -> 3.x migration guide
