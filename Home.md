@@ -43,7 +43,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add a CONTRIBUTING.md file
 * Add 2.x -> 3.x migration guide
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
-* Add discussion forum
+* ~~Add discussion forum~~
+* Add explicit support for p5.js (perhaps under `p5.WedMidi` or `p5.midi`)
 
 
 ## Enhancements to evaluate
