@@ -56,6 +56,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
 * Add continuous integration tool
+* Reading/writing MIDI files
 
 ## Enhancements that have been put on hold for now
 
