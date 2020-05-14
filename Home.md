@@ -44,7 +44,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add 2.x -> 3.x migration guide
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 * ~~Add discussion forum~~
-* Add explicit support for p5.js (perhaps under `p5.WedMidi` or `p5.midi`)
+* Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is pressed or not (involves keeping the state of all notes since they can b scheduled in the future).
 
 
 ## Enhancements to evaluate
