@@ -45,7 +45,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 * ~~Add discussion forum~~
 * Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is pressed or not (involves keeping the state of all notes since they can b scheduled in the future).
-* Method argument checking needs to be systematic in the development (non-minified) version and minimal in the production (minified) version. A library ou our custom validation tools should be used.
+* Method argument checking needs to be systematic in the development (non-minified) version and minimal in the production (minified) version. Validation code should therefore be stripped in the production version using rollup-plugin-strip-code. A library ou our custom validation tools should be used.
 
 
 ## Enhancements to evaluate
