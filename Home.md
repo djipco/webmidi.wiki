@@ -42,7 +42,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
 * Add 2.x -> 3.x migration guide
-* Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 * ~~Add discussion forum~~
 * Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is pressed or not (involves keeping the state of all notes since they can b scheduled in the future).
 * Method argument checking needs to be systematic in the development (non-minified) version and minimal in the production (minified) version. Validation code should therefore be stripped in the production version using rollup-plugin-strip-code. A library ou our custom validation tools should be used.
@@ -61,6 +60,7 @@ or channel-specific: `addListener("event", () => {})` and `addListener("event", 
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
 * Add continuous integration tool
 * Add ability to reading/write MIDI files
+* Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 
 ## Enhancements that have been put on hold for now
 
