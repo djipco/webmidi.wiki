@@ -35,7 +35,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * ~~Add [editorconfig file](https://atom.io/packages/editorconfig)~~
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
-* Complete test suite for all objects
+* ~~Complete test suite for all objects~~
 * Add the ability to individually transpose inputs and outputs
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 * Add a `relay()` (or `forward()`) method on the `Input` object (to behave like a physical MIDI THRU port)
