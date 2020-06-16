@@ -47,7 +47,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)
 * ~~The `addListener()` method on `Input` must accept two signatures depending on whether the event is input-wide
 or channel-specific: `addListener("event", () => {})` and `addListener("event", [1, 2, 3], () => {})`. ~~
-* Dispatch missing channel-mode events on the `Input` object.
 * Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here's a starting point: http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
 * Add proper RPN parsing in InputChannel (http://www.philrees.co.uk/nrpnq.htm)
 * Make Istanbul (nyc) break down the coverage stats by test file.
