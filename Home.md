@@ -61,6 +61,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add ability to reading/write MIDI files
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 * Solid timing, midi clock, sync, transport functionality
+* Helper functions that help to deal with sysex checksum from specific manufacturer (Roland checksum etc)
 
 ## Enhancements that have been put on hold for now
 
