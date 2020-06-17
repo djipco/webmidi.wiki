@@ -60,6 +60,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul.
 * Add continuous integration tool
 * Add ability to reading/write MIDI files
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
+* Solid timing, midi clock, sync, transport functionality
 
 ## Enhancements that have been put on hold for now
 
