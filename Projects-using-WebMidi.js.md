@@ -17,3 +17,11 @@ Here is a list of projects using WebMidi.js behind the scenes. It's fairly limit
 * [MIDI Bricks](https://midi-bricks.timsusa.now.sh/) // A tool to build custom interfaces for MIDI control.
 
 * [Mideo](https://github.com/jwktje/mideo) // A Mac application that turns videos into music.
+
+* [Raaga](https://raaga.io/) // An online app to play and learn music on a keyboard.
+
+* [Pacer Editor](https://studiocode.dev/pacer-editor/#/) // Web interface for the Nektar Pacer MIDI controller.
+
+* [WebAudio Generator](https://webaudio.simmsreeve.com/) // A UI to generate WebAudio code.
+
+* [React Audio Tools](http://react-audio-tools.surge.sh/) // A set of React components to build things with the Web Audio and Web MIDI APIs.
