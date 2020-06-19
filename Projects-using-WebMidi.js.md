@@ -26,4 +26,4 @@ Here is a list of projects using WebMidi.js behind the scenes. It's fairly limit
 
 * [React Audio Tools](http://react-audio-tools.surge.sh/) // A set of React components to build things with the Web Audio and Web MIDI APIs.
 
-* [A.I. Duet](https://experiments.withgoogle.com/ai-duet)
+* [A.I. Duet](https://experiments.withgoogle.com/ai-duet) // A piano that responds to you.
