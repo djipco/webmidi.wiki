@@ -12,7 +12,7 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 
 ## Enhancements for upcoming v3
 
-Work on v3 has started in the **develop** branch. It will be a major overhaul.
+Work on v3 has started in the **develop** branch. It will be a major overhaul. Here is the list of stuff planned for this version:
 
 * ~~Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))~~
 * ~~Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))~~
