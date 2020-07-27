@@ -45,7 +45,10 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * ~~Add discussion forum~~
 * Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is pressed or not (involves keeping the state of all notes since they can be scheduled in the future).
 * Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)
-* Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here's a starting point: http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
+* Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points: 
+  - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
+  - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
+  - http://www.philrees.co.uk/nrpnq.htm
 * Add proper RPN parsing in InputChannel (http://www.philrees.co.uk/nrpnq.htm)
 * Make Istanbul (nyc) break down the coverage stats by test file.
 * Fall back to using a trimmed version of the name if there is no match for the supplied name in methods like: `getOutputByName()`, `getOutputById()`, `getInputByName()`, `getInputById()`, etc.
