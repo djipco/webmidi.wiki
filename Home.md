@@ -52,6 +52,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add proper RPN parsing in InputChannel (http://www.philrees.co.uk/nrpnq.htm)
 * Make Istanbul (nyc) break down the coverage stats by test file.
 * Fall back to using a trimmed version of the name if there is no match for the supplied name in methods like: `getOutputByName()`, `getOutputById()`, `getInputByName()`, `getInputById()`, etc.
+* Add a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117)) 
 
 ## Enhancements to evaluate
 
