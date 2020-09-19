@@ -53,13 +53,13 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Make Istanbul (nyc) break down the coverage stats by test file.
 * Fall back to using a trimmed version of the name if there is no match for the supplied name in methods like: `getOutputByName()`, `getOutputById()`, `getInputByName()`, `getInputById()`, etc.
 * Add a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117)) 
+* Allow `send()` and `sendsysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124)
 
 ## Enhancements to evaluate
 
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
 * Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
-* Allow `send()` and `sendsysex()` to accept `Uint8Array`
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
 * Add continuous integration tool
