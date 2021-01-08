@@ -68,7 +68,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Solid timing, midi clock, sync, transport functionality
 * Helper functions that help to deal with sysex checksum from specific manufacturer (Roland checksum etc)
 * Add explicit support for [Universal System Exclusive Messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
-* Add explicit support for Sample Dump Format
+* Add explicit support for Sample Dump Format (see discussion on [forum](https://webmidijs.org/forum/discussion/30/has-there-been-any-work-on-sample-dump-standard))
 
 ## Enhancements that have been put on hold for now
 
