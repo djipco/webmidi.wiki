@@ -55,6 +55,14 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117)) 
 * Allow `send()` and `sendsysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124)
 
+## Enhancements for the new [website](https://webmidijs.org/)
+
+* Add several usage examples:
+
+  * Vanilla JS
+  * React
+  * How to interface with other MIDI software on macOS, Windows and Linux
+
 ## Enhancements to evaluate
 
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
