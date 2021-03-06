@@ -82,6 +82,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
 * Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
 * Offer better support/examples for React/Svelte/etc components
+* Add capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
 
 ## Enhancements that have been put on hold for now
 
