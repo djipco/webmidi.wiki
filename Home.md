@@ -81,6 +81,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add explicit support for [Universal System Exclusive messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
 * Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
 * Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
+* Offer better support/examples for React/Svelte/etc components
 
 ## Enhancements that have been put on hold for now
 
