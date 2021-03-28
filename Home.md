@@ -84,6 +84,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
 * Offer better support/examples for React/Svelte/etc components
 * Add capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
+* Allow third-party developers to develop modules that facilitate encoding and decoding of device-specific sysex messages (see [forum discussion](https://webmidijs.org/forum/discussion/37/))
 
 ## Enhancements that have been put on hold for now
 
