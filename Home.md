@@ -54,7 +54,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Make Istanbul (nyc) break down the coverage stats by test file.
 * Fall back to using a trimmed version of the name if there is no match for the supplied name in methods like: `getOutputByName()`, `getOutputById()`, `getInputByName()`, `getInputById()`, etc.
 * Add a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117)) 
-* Allow `send()` and `sendsysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124)
+* Allow `send()` and `sendSysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124), [forum thread(https://webmidijs.org/forum/discussion/comment/97#Comment_97))
 
 ## Enhancements for the new [website](https://webmidijs.org/)
 
