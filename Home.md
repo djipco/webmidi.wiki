@@ -33,16 +33,17 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * ~~Add official support for Node.js ([Issue #15](https://github.com/djipco/webmidi/issues/15))~~
 * ~~Allow specifying different note durations and velocities in `playNote()` when using arrays ([Issue #75](https://github.com/djipco/webmidi/issues/75) and [#90](https://github.com/djipco/webmidi/issues/90)).~~ (this is now possible with `Note` objects). 
 * ~~Add [editorconfig file](https://atom.io/packages/editorconfig)~~
+* ~~Complete test suite for all objects~~
+* ~~Add `sendRaw()` method accepting either list of integers or `Uint8Array`.~~
+* Allow `send()` and `sendSysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124), [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)) or to accept a `Message` object.
 * Add `filter` parameter to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 * Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
-* ~~Complete test suite for all objects~~
 * Add the ability to individually transpose inputs and outputs
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
-* Add a `relay()` (or `forward()`) method on the `Input` object (to behave like a physical MIDI THRU port)
+* Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port)
 * Create some usage examples (`examples` folder)
 * Add a CONTRIBUTING.md file
 * Add 2.x -> 3.x migration guide
-* ~~Add discussion forum~~
 * Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is pressed or not (involves keeping the state of all notes since they can be scheduled in the future).
   * This would also allow for the triggering of events when a list of notes are simultaneously held down.
 * Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)
@@ -51,13 +52,12 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
   - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
   - http://www.philrees.co.uk/nrpnq.htm
 * Add proper RPN parsing in InputChannel (http://www.philrees.co.uk/nrpnq.htm)
-* Make Istanbul (nyc) break down the coverage stats by test file.
 * Fall back to using a trimmed version of the name if there is no match for the supplied name in methods like: `getOutputByName()`, `getOutputById()`, `getInputByName()`, `getInputById()`, etc.
 * Add a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117)) 
-* Allow `send()` and `sendSysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124), [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97))
 
 ## Enhancements for the new [website](https://webmidijs.org/)
 
+* ~~Add discussion forum~~
 * Add several usage examples:
 
   * Vanilla JS
@@ -67,12 +67,13 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Enhancements to evaluate
 
+* Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
-* Add explicit support for universal system exclusive messages, real time (0x7F) and non-real time
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
 * Add continuous integration tool
+* Make Istanbul (nyc) break down the coverage stats by test file.
 * Add ability to reading/write MIDI files
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 * Solid timing, midi clock, sync, transport functionality
@@ -80,7 +81,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add explicit support for [Universal System Exclusive Messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
 * Add explicit support for Sample Dump Format (see discussion on [forum](https://webmidijs.org/forum/discussion/30/has-there-been-any-work-on-sample-dump-standard))
 * Add explicit support for [Universal System Exclusive messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
-* Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
 * Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
 * Offer better support/examples for React/Svelte/etc components
 * Add capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
