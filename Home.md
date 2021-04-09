@@ -58,6 +58,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 ## Enhancements for the new [website](https://webmidijs.org/)
 
 * ~~Add discussion forum~~
+* Evaluate moving to **GitHub Discussions** from **Vanilla Forums** (see this [forum post](https://webmidijs.org/forum/discussion/39/use-github-discussionshttps://webmidijs.org/forum/discussion/39/use-github-discussions))
 * Add several usage examples:
 
   * Vanilla JS
