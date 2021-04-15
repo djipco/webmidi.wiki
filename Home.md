@@ -68,6 +68,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Enhancements to evaluate
 
+* Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
 * Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
