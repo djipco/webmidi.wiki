@@ -65,6 +65,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
   * React/Next.js/Svelte/etc.
   * How to interface with other MIDI software on macOS, Windows and Linux
   * Typescript (with example that includes import and bundling).
+  * Electron/NW.js
 
 ## Enhancements to evaluate
 
