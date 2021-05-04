@@ -88,6 +88,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Offer better support/examples for React/Svelte/etc components
 * Add capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
 * Allow third-party developers to develop modules that facilitate encoding and decoding of device-specific sysex messages (see [forum discussion](https://webmidijs.org/forum/discussion/37/))
+* Should the velocity parameter use a 0-127 scale or a 0-1 scale by default (see [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128))
+
 
 ## Enhancements that have been put on hold for now
 
