@@ -91,6 +91,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Allow third-party developers to develop modules that facilitate encoding and decoding of device-specific sysex messages (see [forum discussion](https://webmidijs.org/forum/discussion/37/))
 * Should the velocity parameter use a 0-127 scale or a 0-1 scale by default (see [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128))
 * What should be the default velocity value (see [forum discussion](https://webmidijs.org/forum/discussion/comment/129/#Comment_129))
+* Add timing capabilities such as syncing with Tone.js or being able to schedule events using musical notes.
 
 
 ## Enhancements that have been put on hold for now
