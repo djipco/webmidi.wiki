@@ -55,6 +55,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add a CONTRIBUTING.md file
 * Add 2.x -> 3.x migration guide
 * Add the ability to set default values for attack velocity, release velocity, etc. ( see [forum discussion](https://webmidijs.org/forum/discussion/44/things-in-webmidi-js-2-52-that-make-me-go-huh#latest))
+* Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))
 
 ## Enhancements for the new [website](https://webmidijs.org/)
 
