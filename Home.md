@@ -93,6 +93,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * What should be the default velocity value (see [forum discussion](https://webmidijs.org/forum/discussion/comment/129/#Comment_129))
 * Add timing capabilities such as syncing with Tone.js or being able to schedule events using musical notes.
 * Add the ability to export a MIDI file (perhaps with another lib such as [MidiWriterJS](https://www.npmjs.com/package/midi-writer-js) or [Jazz-Soft](https://jazz-soft.net/demo/WriteMidiFile.html)
+* SMF Support
+* Piano roll
 
 
 ## Enhancements that have been put on hold for now
