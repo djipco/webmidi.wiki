@@ -37,7 +37,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * ~~Add `sendRaw()` method accepting either list of integers or `Uint8Array`.~~
 * Allow `send()` and `sendSysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124), [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)) or perhaps to accept a `Message` object that can be built from a `Uint8Array` (this needs to be carefully examined)
 * Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
-* Allow sending MSB and LSB at once (where appropriate) when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57))
+* As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.
 * Add the ability to individually transpose inputs and outputs
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 * Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port)
