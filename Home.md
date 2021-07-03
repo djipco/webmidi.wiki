@@ -40,7 +40,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.
 * Add the ability to individually transpose inputs and outputs
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
-* Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port)
+* Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port). This could be expanded to a more elaborate routing system ([example](https://github.com/shemeshg/RtMidiWrap#routing-configuration))
 * Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is pressed or not (involves keeping the state of all notes since they can be scheduled in the future).
   * This would also allow for the triggering of events when a list of notes are simultaneously held down.
 * Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)
