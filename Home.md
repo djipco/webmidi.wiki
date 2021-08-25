@@ -95,6 +95,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add the ability to export a MIDI file (perhaps with another lib such as [MidiWriterJS](https://www.npmjs.com/package/midi-writer-js) or [Jazz-Soft](https://jazz-soft.net/demo/WriteMidiFile.html)
 * SMF Support
 * Piano roll
+* Add the ability to send grouped messages for CC events (and potentially others)
 
 
 ## Enhancements that have been put on hold for now
