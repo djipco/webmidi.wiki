@@ -56,6 +56,9 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add 2.x -> 3.x migration guide
 * Add the ability to set default values for attack velocity, release velocity, etc. ( see [forum discussion](https://webmidijs.org/forum/discussion/44/things-in-webmidi-js-2-52-that-make-me-go-huh#latest))
 * Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))
+* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
+* Should the velocity parameter use a 0-127 scale or a 0-1 scale by default? (see [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128) and [GitHub Discussion](https://github.com/djipco/webmidi/discussions/157))
+* Add convenience method to convert float and 7 bit: `to7bit()` and `toNormalized()`
 
 ## Enhancements for the new [website](https://webmidijs.org/)
 
@@ -73,7 +76,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
 * Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
-* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 * Implement show control protocol subset
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
@@ -89,14 +91,11 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Offer better support/examples for React/Svelte/etc components
 * Add capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
 * Allow third-party developers to develop modules that facilitate encoding and decoding of device-specific sysex messages (see [forum discussion](https://webmidijs.org/forum/discussion/37/))
-* Should the velocity parameter use a 0-127 scale or a 0-1 scale by default (see [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128))
-* What should be the default velocity value (see [forum discussion](https://webmidijs.org/forum/discussion/comment/129/#Comment_129))
 * Add timing capabilities such as syncing with Tone.js or being able to schedule events using musical notes.
 * Add the ability to export a MIDI file (perhaps with another lib such as [MidiWriterJS](https://www.npmjs.com/package/midi-writer-js) or [Jazz-Soft](https://jazz-soft.net/demo/WriteMidiFile.html)
 * SMF Support
 * Piano roll
 * Add the ability to send grouped messages for CC events (and potentially others)
-
 
 ## Enhancements that have been put on hold for now
 
