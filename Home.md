@@ -80,6 +80,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Should parameters (e.g. velocity) be specified as 7bit value (0-127) or normalized value (0-1) ? See [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128) and [GitHub Discussion](https://github.com/djipco/webmidi/discussions/157)
 
+* What should be the default channel value for listening and sending? I think listening in all channels will help beginners and does  risk clogging the system. Sending to all channels by default is kinda weird, though.
+
 ## Enhancements for the [website](https://webmidijs.org/) and documentation
 
 * ~~Add discussion forum~~
