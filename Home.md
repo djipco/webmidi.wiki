@@ -105,6 +105,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Enhancements to evaluate
 
+* Add the option to create sysex plugins foe various devices
+
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
 
 * Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
