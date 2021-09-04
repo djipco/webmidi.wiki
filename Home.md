@@ -105,7 +105,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Enhancements to evaluate
 
-* Add the option to create sysex plugins foe various devices
+* Add the option to create sysex plugins foe various devices [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)
 
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
 
