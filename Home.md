@@ -79,9 +79,20 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Questions
 
-* Should parameters (e.g. velocity) be specified as 7bit value (0-127) or normalized value (0-1) ? See [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128) and [GitHub Discussion](https://github.com/djipco/webmidi/discussions/157)
+* Should parameters (e.g. velocity) be specified as 7bit value (0-127) or normalized value (0-1) ? See [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128) and [GitHub Discussion](https://github.com/djipco/webmidi/discussions/157). This applies to:
 
-* What should be the default channel value for listening and sending? I think listening in all channels will help beginners and does  risk clogging the system. Sending to all channels by default is kinda weird, though.
+  * `Output.setKeyAftertouch()` - pressure
+  * `Output.setChannelAftertouch()` - aftertouch
+  * `Output.setPitchBend()` - bend
+  * `Output.playNote()` - attack, release
+  * `Output.sendNoteOn()` - attack
+  * `Note()`
+
+setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
+
+* What should be the default channel value for listening and sending? I think listening on all channels will help beginners and doesn't risk clogging the system. Sending to all channels by default is kinda weird, though.
+
+* Should all values be zero-indexed (MIDI channels, bank numbers, etc.)
 
 ## Enhancements for the [website](https://webmidijs.org/) and documentation
 
