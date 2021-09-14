@@ -140,7 +140,6 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 
 * Helper functions that help to deal with sysex checksum from specific manufacturer (Roland checksum etc)
 
-
 * Add explicit support for Sample Dump Format (see discussion on [forum](https://webmidijs.org/forum/discussion/30/has-there-been-any-work-on-sample-dump-standard))
 
 * Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
@@ -156,6 +155,8 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 * Piano roll
 
 * Add the ability to send grouped messages for CC events (and potentially others)
+
+* Check if something specific needs to be done to support Electron ([this discussion](https://www.electronjs.org/docs/api/session#sessetpermissionrequesthandlerhandler)).
 
 ## Enhancements that have been put on hold for now
 
