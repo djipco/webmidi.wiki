@@ -14,6 +14,11 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 
 Work on v3 has started in the **develop** branch. It will be a major overhaul. Here is the list of stuff planned for this version:
 
+* Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points: 
+  - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
+  - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
+  - http://www.philrees.co.uk/nrpnq.htm
+
 * As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.
 
 * Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port). This could be expanded to a more elaborate filtering and routing system ([example](https://github.com/shemeshg/RtMidiWrap#routing-configuration))
@@ -23,11 +28,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is currently playing or not (involves keeping the state of all notes since they can be scheduled in the future).
 
   * This would also allow for the triggering of events when a list of notes are simultaneously held down.
-
-* Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points: 
-  - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
-  - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
-  - http://www.philrees.co.uk/nrpnq.htm
 
 * Add a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117))
 
