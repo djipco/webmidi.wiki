@@ -18,8 +18,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.
 
-* Add the ability to individually transpose `Input`, `Output`, `InputChannel` and `OutputChannel`.
-
 * Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port). This could be expanded to a more elaborate filtering and routing system ([example](https://github.com/shemeshg/RtMidiWrap#routing-configuration))
 
 * Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
@@ -53,7 +51,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 
-
+* ~~Add the ability to individually transpose `Input`, `Output`, `InputChannel` and `OutputChannel`.~~
 * ~~Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))~~
 * ~~Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))~~
 * ~~Move to Rollup for packaging the library ([Issue #61](https://github.com/djipco/webmidi/issues/61))~~
