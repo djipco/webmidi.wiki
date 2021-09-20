@@ -30,8 +30,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)
 
-* Add convenience method to convert float and 7 bit: `to7bit()` and `toNormalized()`
-
 * Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points: 
   - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
   - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
@@ -51,6 +49,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 
+* ~~* Add convenience method to convert float and 7 bit: `to7bit()` and `toNormalized()`~~
 * ~~Add the ability to individually transpose `Input`, `Output`, `InputChannel` and `OutputChannel`.~~
 * ~~Add `InputChannel` and `OutputChannel` objects ([Issue #20](https://github.com/djipco/webmidi/issues/20))~~
 * ~~Use ES6+ modern syntax and add default export so library can be imported with `import` (Issues [#49](https://github.com/djipco/webmidi/issues/49) and [#89](https://github.com/djipco/webmidi/issues/89))~~
