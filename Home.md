@@ -94,6 +94,10 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 
 * Should all values be zero-indexed (MIDI channels, bank numbers, etc.)
 
+* Should `sendNoteOn()` and `sendNoteOff()` accept a Note object as parameter?
+
+* Should we add a `Message` object
+
 ## Enhancements for the [website](https://webmidijs.org/) and documentation
 
 * ~~Add discussion forum~~
