@@ -43,6 +43,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 
+* ~~Add a `Message` object~~
 * ~~Add the ability to set default values for attack velocity, release velocity, etc. ( see [forum discussion](https://webmidijs.org/forum/discussion/44/things-in-webmidi-js-2-52-that-make-me-go-huh#latest))~~
 * ~~* Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)~~
 * ~~* Add convenience method to convert float and 7 bit: `to7bit()` and `toNormalized()`~~
@@ -88,8 +89,6 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 * Should all values be zero-indexed (MIDI channels, bank numbers, etc.)
 
 * Should `sendNoteOn()` and `sendNoteOff()` accept a Note object as parameter?
-
-* Should we add a `Message` object
 
 ## Enhancements for the [website](https://webmidijs.org/) and documentation
 
