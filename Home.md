@@ -112,7 +112,9 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 
 ## Enhancements to evaluate
 
-* Add the option to create sysex plugins foe various devices [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)
+* Add a `stopAllNotes()`
+
+* Add the option to create sysex plugins for various devices [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)
 
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
 
