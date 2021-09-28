@@ -14,11 +14,6 @@ As of August 2019, version 2 is pretty much feature frozen (hotfixes will be rel
 
 Work on v3 has started in the **develop** branch. It will be a major overhaul. Here is the list of stuff planned for this version:
 
-* Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points: 
-  - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
-  - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
-  - http://www.philrees.co.uk/nrpnq.htm
-
 * As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.
 
 * Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port). This could be expanded to a more elaborate filtering and routing system ([example](https://github.com/shemeshg/RtMidiWrap#routing-configuration))
@@ -41,8 +36,11 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 
+* ~~Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points:~~
+  - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
+  - https://www.elektronauts.com/t/nrpn-tutorial-how-to/46669
+  - http://www.philrees.co.uk/nrpnq.htm
 * ~~Allow `sendSysex()` to accept `Uint8Array` ([Issue #124](https://github.com/djipco/webmidi/issues/124), [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)) or perhaps to accept a `Message` object that can be built from a `Uint8Array` (this needs to be carefully examined)~~
-
 * ~~Add a `Message` object~~
 * ~~Add the ability to set default values for attack velocity, release velocity, etc. ( see [forum discussion](https://webmidijs.org/forum/discussion/44/things-in-webmidi-js-2-52-that-make-me-go-huh#latest))~~
 * ~~* Various utility methods should probably be stashed in a `Utils` class (e.g. getCcNameByNumber(), etc.)~~
