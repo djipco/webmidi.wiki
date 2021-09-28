@@ -32,8 +32,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
   * This could also include the capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
 
-* Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
-
 * ~~As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.~~
 * ~~Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points:~~
   - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
@@ -110,6 +108,8 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 ## Enhancements to evaluate
 
 * Add a `stopAllNotes()`
+
+* Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 
 * Add the option to create sysex plugins for various devices [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)
 
