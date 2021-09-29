@@ -71,6 +71,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Should `sendNoteOn()` and `sendNoteOff()` accept a Note object as parameter?
 
+* Should all enums be put in their own classe ?
+
 ## Enhancements for the [website](https://webmidijs.org/) and documentation
 
 * ~~Add discussion forum~~
