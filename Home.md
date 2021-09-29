@@ -91,7 +91,20 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add a CONTRIBUTING.md file
 
+
 ## Enhancements to evaluate
+
+* Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
+
+* Add a `stopAllNotes()` method
+
+* Calculate time values and make them directly available for `songposition` and `timecode` message
+
+* Make Istanbul (nyc) break down the coverage stats by test file.
+
+* Add the ability to send grouped messages for CC events (and potentially others)
+
+* Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
 
 * Add explicit support for [Universal System Exclusive Messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
 
@@ -101,23 +114,15 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
   * Implement show control protocol subset
 
-* Add a `stopAllNotes()`
-
 * Add ability to inject Jazz-Plugin code for browsers with no native Web MIDI API support.
 
 * Add the option to create sysex plugins for various devices [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)
-
-* Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
-
-* Calculate time values and make them directly available for `songposition` and `timecode` message
 
 * Add [issue and PR templates](https://help.github.com/en/github/building-a-strong-community/about-issue-and-pull-request-templates)
 
 * Add continuous integration tool
 
-* Make Istanbul (nyc) break down the coverage stats by test file.
-
-* Add ability to reading/write MIDI files
+* Add ability to read/write MIDI files
 
 * Add site to [js.org](https://js.org/) (i.e. webmidi.js.org)
 
@@ -126,8 +131,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 * Helper functions that help to deal with sysex checksum from specific manufacturer (Roland checksum etc)
 
 * Add explicit support for Sample Dump Format (see discussion on [forum](https://webmidijs.org/forum/discussion/30/has-there-been-any-work-on-sample-dump-standard))
-
-* Add support for [MIDI Polyphonic Expressions](https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe).
 
 * Allow third-party developers to develop modules that facilitate encoding and decoding of device-specific sysex messages (see [forum discussion](https://webmidijs.org/forum/discussion/37/))
 
@@ -139,11 +142,10 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Piano roll
 
-* Add the ability to send grouped messages for CC events (and potentially others)
-
 * Check if something specific needs to be done to support Electron ([this discussion](https://www.electronjs.org/docs/api/session#sessetpermissionrequesthandlerhandler)).
 
 ## Enhancements that have been put on hold for now
 
 * Consider usage of pipelining operator for patching webmidi function calls to a sequence: (https://github.com/tc39/proposal-pipeline-operator/blob/master/README.md#introduction) (https://babeljs.io/blog/2019/01/21/7.3.0#smart-pipeline-operator-9179-https-githubcom-babel-babel-pull-9179)
+
 * Consider using middleware approach for making the app pluggable (https://github.com/unbug/js-middleware)
