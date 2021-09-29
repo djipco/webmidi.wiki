@@ -18,14 +18,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))
 
-* Add explicit support for [Universal System Exclusive Messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
-
-  * This would include a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117))
-
-  * This could also include the capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
-
-  * Implement show control protocol subset
-
 * ~~As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.~~
 * ~~Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points:~~
   - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
@@ -71,7 +63,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
   * `Output.sendNoteOn()` - attack
   * `Note()`
 
-setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
+  setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 
 * What should be the default channel value for listening and sending? I think listening on all channels will help beginners and doesn't risk clogging the system. Sending to all channels by default is kinda weird, though.
 
@@ -100,6 +92,14 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 * Add a CONTRIBUTING.md file
 
 ## Enhancements to evaluate
+
+* Add explicit support for [Universal System Exclusive Messages](https://www.midi.org/specifications-old/item/table-4-universal-system-exclusive-messages)
+
+  * This would include a `sendIdentityRequest()` method to the output object (perhaps with a `getIdentity()` companion method that waits for the response) ([Issue #117](https://github.com/djipco/webmidi/issues/117))
+
+  * This could also include the capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
+
+  * Implement show control protocol subset
 
 * Add a `stopAllNotes()`
 
