@@ -32,6 +32,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
   * This could also include the capability to query device for make/model (similar to [jzz-midi-gear](https://www.npmjs.com/package/jzz-midi-gear))
 
+  * Implement show control protocol subset
+
 * ~~As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.~~
 * ~~Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points:~~
   - http://tetradev.blogspot.com/2010/03/nrpns-part-2-nrpns-in-ableton-with-max.html
@@ -114,10 +116,6 @@ setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 * Add the option to create sysex plugins for various devices [forum thread](https://webmidijs.org/forum/discussion/comment/97#Comment_97)
 
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
-
-* Create a standardized MIDIMessage object that can be passed around and chained (see suggestion by Avrick in the survey). For instance, an inbound message could be sent out by simply passing it to the `send()` method.
-
-* Implement show control protocol subset
 
 * Calculate time values and make them directly available for `songposition` and `timecode` message
 
