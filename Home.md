@@ -16,7 +16,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
 
-* Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))
+* ~~Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))~~
 
 * ~~As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.~~
 * ~~Rewrite the NRPN parsing mechanism in InputChannel. I do not think it works correctly. Here are starting points:~~
