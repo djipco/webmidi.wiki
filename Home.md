@@ -73,7 +73,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * ~~Add discussion forum~~
 
-* Evaluate moving to **GitHub Discussions** from **Vanilla Forums** (see this [forum post](https://webmidijs.org/forum/discussion/39/use-github-discussionshttps://webmidijs.org/forum/discussion/39/use-github-discussions))
+* ~~Evaluate moving to **GitHub Discussions** from **Vanilla Forums** (see this [forum post](https://webmidijs.org/forum/discussion/39/use-github-discussionshttps://webmidijs.org/forum/discussion/39/use-github-discussions))~~
 
 * Add several usage examples:
 
