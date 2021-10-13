@@ -10,7 +10,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 
-* Add `getNoteState()` method to `OutputChannel` so it it is possible to check if a note is currently playing or not (involves keeping the state of all notes since they can be scheduled in the future).
+* Add `getNoteState()` method to `InputChannel` so it it is possible to check if a note is currently playing or not (involves keeping the state of all notes since they can be scheduled in the future).
 
   * This would also allow for the triggering of events when a list of notes are simultaneously held down.
 
