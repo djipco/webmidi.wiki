@@ -10,8 +10,9 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 
-* Make sure it works with TypeScript in various scenarios ([Issue #82](https://github.com/djipco/webmidi/issues/82)) and add proper type definitions to DefinitelyTyped (perhaps using [dts-gen](https://github.com/Microsoft/dts-gen))
+* Publish TypeScript definitions to DefinitelyTyped
 
+* ~~Add mechanism to Generate TypeScript type definitions (.d.ts files)~~
 * ~~Add `getNoteState()` method to `InputChannel` so it it is possible to check if a note is currently playing or not. This allows to check for chords when a **noteon** message is received.~~
 * ~~Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))~~
 * ~~As suggested by users, allow sending MSB and LSB at once when sending control change messages ([Issue #57](https://github.com/djipco/webmidi/issues/57)). This would have to be done for CC messages 0-31 which all have a matching LSB.~~
@@ -76,8 +77,9 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
   * Vanilla JS
   * React/Next.js/Svelte/etc.
   * How to interface with other MIDI software on macOS, Windows and Linux
-  * Typescript (with example that includes import and bundling).
-  * Electron/NW.js
+  * Typescript, with examples such import and bundling ([see Issue #82](https://github.com/djipco/webmidi/issues/82))
+
+* Electron/NW.js
 
 * The examples' source should be available in the `examples` folder of the repo
 
