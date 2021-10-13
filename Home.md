@@ -69,8 +69,6 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Should all values be zero-indexed (MIDI channels, bank numbers, etc.)
 
-* Should `sendNoteOn()` and `sendNoteOff()` accept a Note object as parameter?
-
 ## Enhancements for the [website](https://webmidijs.org/) and documentation
 
 * ~~Add discussion forum~~
