@@ -10,7 +10,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 
-* Publish TypeScript definitions to DefinitelyTyped
+* Publish TypeScript definitions to DefinitelyTyped when v3 is stable
 
 * ~~Add mechanism to Generate TypeScript type definitions (.d.ts files)~~
 * ~~Add `getNoteState()` method to `InputChannel` so it it is possible to check if a note is currently playing or not. This allows to check for chords when a **noteon** message is received.~~
