@@ -55,7 +55,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
   * `Output.setKeyAftertouch()` - pressure
   * `Output.setChannelAftertouch()` - aftertouch
-  * `Output.setPitchBend()` - bend
+  * ~~`Output.setPitchBend()`~~ - bend
   * `Output.playNote()` - attack, release
   * `Output.sendNoteOn()` - attack
   * ~~`Note()`~~
