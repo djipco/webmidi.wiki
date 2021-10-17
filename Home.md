@@ -58,7 +58,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
   * `Output.setPitchBend()` - bend
   * `Output.playNote()` - attack, release
   * `Output.sendNoteOn()` - attack
-  * `Note()`
+  * ~~`Note()`~~
 
   setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
 
