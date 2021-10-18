@@ -61,20 +61,22 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
   Currently, these methods accept a 7bit value directly, through the `rawValue` option parameter or by specifying a pair of [msb, lsb]
 
     * ~~`Note()` constructor (attack, release)~~
-    * ~~`Output.playNote()` (note number, attack, release)~~
+    * ~~`OutputChannel.playNote()` (note number, attack, release)~~
 
-    * `Output.sendNoteOff()` (release)
-    * `Output.sendNoteOn()` (attack)
+    * `OutputChannel.sendNoteOff()` (release)
+    * `OutputChannel.sendNoteOn()` (attack)
 
-    * `Output.setMasterTuning()` (msb/lsb)
-    * `Output.setPitchBend()` (msb/lsb)
-    * `Output.setPitchBendRange()` (msb/lsb)
-    * `Output.setModulationRange()` (msb/lsb)
+    * `OutputChannel.setMasterTuning()` (msb/lsb)
+    * `OutputChannel.setPitchBend()` (msb/lsb)
+    * `OutputChannel.setPitchBendRange()` (msb/lsb)
+    * `OutputChannel.setModulationRange()` (msb/lsb)
 
-    * `Output.setTuningBank()` (value: 1-128)
-    * `Output.setTuningProgram()` (value: 1-128)
-    * `Output.setProgram()` (value: 1-128)
-    * `Output.sendControlChange()` (value: 0-127)
+    * `OutputChannel.setTuningBank()` (value: 1-128)
+    * `OutputChannel.setTuningProgram()` (value: 1-128)
+    * `OutputChannel.setProgram()` (value: 1-128)
+    * `OutputChannel.sendControlChange()` (value: 0-127)
+
+  We also need to look at methods of the `Output`object
 
 * What should be the default channel value for listening and sending? I think listening on all channels will help beginners and doesn't risk clogging the system. Sending to all channels by default is kinda weird, though.
 
