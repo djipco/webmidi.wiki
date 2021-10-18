@@ -51,36 +51,30 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Questions
 
-* Should parameters (e.g. velocity) be specified as 7bit value (0-127) or as normalized float (0-1) ? See [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128) and [GitHub Discussion](https://github.com/djipco/webmidi/discussions/157).
+* Should parameters (e.g. velocity) be specified and reported as 7bit values (0-127) or as normalized floats (0-1) ? See [forum discussion](https://webmidijs.org/forum/discussion/comment/128/#Comment_128) and [GitHub Discussion](https://github.com/djipco/webmidi/discussions/157).
 
-  These are the methods where the problem surfaces (they require a float):
+  These are the methods where the problem surfaces (by default, they expect a float):
 
     * `Output.setKeyAftertouch()` (pressure)
     * `Output.setChannelAftertouch()` (aftertouch)
     
-
   Currently, these methods accept a 7bit value directly, through the `rawValue` option parameter or by specifying a pair of [msb, lsb]
 
-    * ~~ `Note()` constructor (attack, release) ~~
-    * ~~ `Output.playNote()` (attack, release) ~~
+    * ~~`Note()` constructor (attack, release)~~
+    * ~~`Output.playNote()` (note number, attack, release)~~
+
     * `Output.sendNoteOff()` (release)
     * `Output.sendNoteOn()` (attack)
-    * `Output.setPitchBend()` (value)
-    * `setProgram()` (value)
-    * `setTuningBank()` (value: 1-128)
-    * `setTuningBank()` (value: 1-128)
 
-  These methods already use 0-127 because the values are not a scale but discrete values:
+    * `Output.setMasterTuning()` (msb/lsb)
+    * `Output.setPitchBend()` (msb/lsb)
+    * `Output.setPitchBendRange()` (msb/lsb)
+    * `Output.setModulationRange()` (msb/lsb)
 
-    * `setModulationRange()` (semitones, cents)
-    * `sendControlChange()` (value)
-  
-  * ~~`Output.setPitchBend()`~~ - bend
-  * 
-  
-  
-
-  setPitchBendRange() and setModulationRange () already use 0-127 for LSB/MSB
+    * `Output.setTuningBank()` (value: 1-128)
+    * `Output.setTuningProgram()` (value: 1-128)
+    * `Output.setProgram()` (value: 1-128)
+    * `Output.sendControlChange()` (value: 0-127)
 
 * What should be the default channel value for listening and sending? I think listening on all channels will help beginners and doesn't risk clogging the system. Sending to all channels by default is kinda weird, though.
 
