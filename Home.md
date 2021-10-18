@@ -70,13 +70,16 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
     * `OutputChannel.setPitchBend()` (msb/lsb)
     * `OutputChannel.setPitchBendRange()` (msb/lsb)
     * `OutputChannel.setModulationRange()` (msb/lsb)
+    * `Output.setSongPosition()` (value: 1-16383)
 
     * `OutputChannel.setTuningBank()` (value: 1-128)
     * `OutputChannel.setTuningProgram()` (value: 1-128)
     * `OutputChannel.setProgram()` (value: 1-128)
     * `OutputChannel.sendControlChange()` (value: 0-127)
 
-  We also need to look at methods of the `Output`object
+    * `Output.setSong()` (value: 1-128)
+
+  We also need to look at methods of the `Output` object
 
 * What should be the default channel value for listening and sending? I think listening on all channels will help beginners and doesn't risk clogging the system. Sending to all channels by default is kinda weird, though.
 
