@@ -110,7 +110,7 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
 
-* Emit events on `send()` so outbound MIDI messages can be listen for (Issue #171)
+* Emit events on `send()` so outbound MIDI messages can be listen for ([Discussion #171](https://github.com/djipco/webmidi/discussions/171))
 
 * Add a `stopAllNotes()` method
 
