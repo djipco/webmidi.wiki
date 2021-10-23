@@ -6,12 +6,11 @@ This page may grow to include more information but, for now, its sole purpose is
 
 Work on v3 has started in the **develop** branch. It will be a major overhaul. Here is the list of stuff planned for this version:
 
-* Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port). This could be expanded to a more elaborate filtering and routing system ([example](https://github.com/shemeshg/RtMidiWrap#routing-configuration))
-
 * Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))
 
 * Publish TypeScript definitions to DefinitelyTyped when v3 is stable (https://definitelytyped.org/guides/contributing.html)
 
+* ~~Add a way to forward inbound messages on an `Input` object to an `Output` (to behave like a physical MIDI THRU port). This could be expanded to a more elaborate filtering and routing system ([example](https://github.com/shemeshg/RtMidiWrap#routing-configuration))~~
 * ~~Add mechanism to Generate TypeScript type definitions (.d.ts files)~~
 * ~~Add `getNoteState()` method to `InputChannel` so it it is possible to check if a note is currently playing or not. This allows to check for chords when a **noteon** message is received.~~
 * ~~Properly handle when a laptop's lid is closed then reopened ([Issue #140](https://github.com/djipco/webmidi/issues/140))~~
