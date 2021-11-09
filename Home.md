@@ -107,6 +107,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 ## Enhancements to evaluate
 
+* Allow the first argument of `output.playNote( )` to be ‘0:0’ as ‘A0’, ‘7:3’ as ‘E:3’ and so on.
+
 * Add a "mute" button for inputs/outputs
 
 * Include the ability to add MIDI event listeners at the WebMidi.js level ([Issue #138](https://github.com/djipco/webmidi/issues/138))
