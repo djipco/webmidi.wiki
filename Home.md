@@ -8,6 +8,8 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
 
 * Use `release` and `rawRelease` (instead of `release` and `useRaw`) in Output (and wherever appropriate)
 
+* Review method names for `Output` object
+
 * Publish TypeScript definitions to DefinitelyTyped when v3 is stable (https://definitelytyped.org/guides/contributing.html)
 
 * ~~Add `filter` option to allow listening to only a subset of events (e.g. specific controller change or NRPN messages, discussed in [PR #88](https://github.com/djipco/webmidi/pull/88))~~
