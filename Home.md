@@ -70,12 +70,12 @@ Work on v3 has started in the **develop** branch. It will be a major overhaul. H
     * `OutputChannel.setModulationRange()` (msb/lsb)
     * `Output.setSongPosition()` (value: 1-16383)
 
-    * `OutputChannel.setTuningBank()` (value: 1-128)
-    * `OutputChannel.setTuningProgram()` (value: 1-128)
-    * `OutputChannel.setProgram()` (value: 1-128)
+    * `OutputChannel.setTuningBank()` (value: 0-127)
+    * `OutputChannel.setTuningProgram()` (value: 0-127)
+    * `OutputChannel.setProgram()` (value: 0-127)
     * `OutputChannel.sendControlChange()` (value: 0-127)
 
-    * `Output.setSong()` (value: 1-128)
+    * `Output.setSong()` (value: 0-127)
 
   We also need to look at methods of the `Output` object
 
