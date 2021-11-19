@@ -46,10 +46,7 @@ This page is being retired. For upcoming enhancements, check out the [new websit
   * React/Next.js/Svelte/etc.
   * How to interface with other MIDI software on macOS, Windows and Linux
   * Typescript, with examples such import and bundling ([see Issue #82](https://github.com/djipco/webmidi/issues/82))
-
-* Electron/NW.js
-
-* The examples' source should be available in the `examples` folder of the repo
+  * Electron/NW.js
 
 * Add a CONTRIBUTING.md file
 
